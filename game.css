@@ -1,0 +1,64 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(to bottom, purple, pink);
+    text-align: center;
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.fox-game {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.2);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.star { color: gold; font-size: 24px; }
+
+.square { 
+    background: linear-gradient(45deg, gold, orange);
+    display: inline-block;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(255,215,0,0.5);
+    animation: sparkle 1s infinite alternate;
+    cursor: pointer;
+    border: 3px solid #ffd700;
+    transition: all 0.3s;
+}
+
+.square:hover { transform: scale(1.05); }
+
+@keyframes sparkle {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+#play-again {
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 20px;
+    font-family: inherit;
+}
+
+#play-again:hover { 
+    background: #ff1493; 
+    transform: scale(1.05); 
+}
+
+.collected {
+    background: linear-gradient(45deg, cyan, blue) !important;
+}
